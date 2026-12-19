@@ -29,3 +29,7 @@
 ![效果图](https://github.com/terryqc/SmartSpeaker/blob/master/File/%E5%AE%9E%E7%89%A9%E5%9B%BE1.jpg)
 
 ![效果图](https://github.com/terryqc/SmartSpeaker/blob/master/File/%E5%AE%9E%E7%89%A9%E5%9B%BE2.jpg)
+
+---
+
+> 更多原创软件与教程：[9号造物（maker9.cn）](https://maker9.cn/) · [留言联系](https://maker9.cn/contact)
